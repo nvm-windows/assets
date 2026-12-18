@@ -2,14 +2,14 @@
   "name": "sync-assets",
   "version": 1,
   "hashes": {
-    "news.dll": "a268d724b8914197b488153ee06b1d9f6a9e4c1728e1f9a910fa28b4c6c9d726",
-    "releases.dll": "823e600b00377f17c7860b37dc698e3fff7cdc6cb20a2663ef0c5bfacea2d5d5",
-    "subscription.dll": "853ac9f12a8c3a11b5857da922c1a26a90ab19ced02bc451d035a1fcd6d8aa7d",
-    "update.dll": "fe46f3e83f01233c9ca16f95f58eb0998173aceb5d96172691d8bf77125a1d2d",
-    "upgrade.dll": "8bad04f922bfa9118a0b30e8e771d49e7fe74dd3fa291dacc561aa67e65cbd27",
-    "checks/core.dll": "a0fdf3fe5de0c6adfc0f8ed587d8e83cebd443b04f97e1e8fa5de0d1a9562dfb",
-    "core.dll": "a0fdf3fe5de0c6adfc0f8ed587d8e83cebd443b04f97e1e8fa5de0d1a9562dfb",
-    "checks/manifest.json": "d10c1584fb42a1490d8f886eea24040106776506ede512250e584222f7104574",
-    "manifest.json": "d10c1584fb42a1490d8f886eea24040106776506ede512250e584222f7104574"
+    "news.dll": "6aea770f675ac2d8a44609e74c3246e00839168eeb09ed0ea3d62e2f1be9fcd1",
+    "releases.dll": "7307329b3980ccc698c18e2c9ddaf9eefb5ca64ac61abfa6879e7d311a8efa79",
+    "subscription.dll": "9cb4b4cd394dc3f2929681560085d55e07ac4fa24d22925acc3c9c8c6ae52b81",
+    "update.dll": "00927fc016a777bc473f31025d833276b68c0d4d67ce7a47ed6f4cd528375154",
+    "upgrade.dll": "41f44c7fa8080b388bf167e8f1dbcf238cf4102859c04b764fa9a564b4dc84b4",
+    "checks/core.dll": "90a0430be1f1223b61e0bbb5dce8209e99466f3f1d17e9ea55e34e73a70113ac",
+    "core.dll": "90a0430be1f1223b61e0bbb5dce8209e99466f3f1d17e9ea55e34e73a70113ac",
+    "checks/manifest.json": "000238ea1f4430e4ca4e5721929587fdfd9ab710e3dd0f78d0107fc2fd219a89",
+    "manifest.json": "000238ea1f4430e4ca4e5721929587fdfd9ab710e3dd0f78d0107fc2fd219a89"
   }
 }
